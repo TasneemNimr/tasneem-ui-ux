@@ -33,7 +33,7 @@ Version 1.0 is a working hypothesis: visual defaults are provisional, and no use
 | Where | How | Status |
 |---|---|---|
 | Claude Code (CLI and VS Code extension) | Plugin, or script | Plugin install and skill run tested with Claude Code 2.1.335 on Windows. Installer tested on Windows, Linux and macOS in CI |
-| Claude on the web and desktop | Upload the ZIP | Package follows Anthropic's documented layout; upload in the web interface has not been tested by the author yet |
+| Claude on the web and desktop | Upload the ZIP | The author has uploaded the skill to Claude and confirms it works |
 | Other Agent Skills tools | Copy the folder | Not tested |
 
 Requirements: a Claude account with Skills available. No API keys, packages or network access are needed by the skill. Editing Figma or a codebase needs the matching tools and permissions.
