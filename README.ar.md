@@ -9,6 +9,7 @@
 **بصمة تصميم شخصية لـ Claude: واجهات مميزة وسهلة الوصول وثنائية اللغة، بعيداً عن الشكل العام المكرر.**
 
 [![آخر إصدار](https://img.shields.io/github/v/release/TasneemNimr/tasneem-ui-ux?label=release)](https://github.com/TasneemNimr/tasneem-ui-ux/releases/latest)
+[![التحقق](https://github.com/TasneemNimr/tasneem-ui-ux/actions/workflows/validate.yml/badge.svg)](https://github.com/TasneemNimr/tasneem-ui-ux/actions/workflows/validate.yml)
 ![Claude skill](https://img.shields.io/badge/Claude-Agent%20Skill-175c58)
 [![الترخيص](https://img.shields.io/badge/license-All%20rights%20reserved-b64e2c)](LICENSE)
 [![النجوم](https://img.shields.io/github/stars/TasneemNimr/tasneem-ui-ux?style=flat)](https://github.com/TasneemNimr/tasneem-ui-ux/stargazers)
@@ -33,7 +34,7 @@
 
 | البيئة | الطريقة | حالة الاختبار |
 |---|---|---|
-| Claude Code (الطرفية وإضافة VS Code) | إضافة (Plugin) أو سكربت | اختُبر تثبيت الإضافة وتشغيل المهارة على Claude Code 2.1.335 في ويندوز. واختُبر المثبّت في ويندوز (PowerShell 5.1 و Git Bash)، ولم يُختبر على لينكس وماك بعد |
+| Claude Code (الطرفية وإضافة VS Code) | إضافة (Plugin) أو سكربت | اختُبر تثبيت الإضافة وتشغيل المهارة على Claude Code 2.1.335 في ويندوز. واختُبر المثبّت على ويندوز ولينكس وماك عبر CI |
 | Claude على الويب وسطح المكتب | رفع ملف ZIP | الحزمة تتبع البنية الموثقة من Anthropic، ولم تختبر صاحبة العمل الرفع من واجهة الويب بعد |
 | أدوات أخرى تدعم Agent Skills | نسخ المجلد | لم تُختبر |
 
