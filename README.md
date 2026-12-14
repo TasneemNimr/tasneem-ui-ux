@@ -7,7 +7,6 @@
 **A personal design DNA for Claude: distinctive, accessible, bilingual UI/UX instead of the generic AI look.**
 
 [![Latest release](https://img.shields.io/github/v/release/TasneemNimr/tasneem-ui-ux?label=release)](https://github.com/TasneemNimr/tasneem-ui-ux/releases/latest)
-[![Validate](https://github.com/TasneemNimr/tasneem-ui-ux/actions/workflows/validate.yml/badge.svg)](https://github.com/TasneemNimr/tasneem-ui-ux/actions/workflows/validate.yml)
 ![Claude skill](https://img.shields.io/badge/Claude-Agent%20Skill-175c58)
 [![License](https://img.shields.io/badge/license-All%20rights%20reserved-b64e2c)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/TasneemNimr/tasneem-ui-ux?style=flat)](https://github.com/TasneemNimr/tasneem-ui-ux/stargazers)
@@ -32,7 +31,7 @@ Version 1.0 is a working hypothesis: visual defaults are provisional, and no use
 
 | Where | How | Status |
 |---|---|---|
-| Claude Code (CLI and VS Code extension) | Plugin, or script | Plugin install and skill run tested with Claude Code 2.1.335 on Windows. Installer tested on Windows, Linux and macOS in CI |
+| Claude Code (CLI and VS Code extension) | Plugin, or script | Plugin install and skill run tested with Claude Code 2.1.335 on Windows. Installer tested on Windows (PowerShell 5.1 and Git Bash); not yet tested on Linux or macOS |
 | Claude on the web and desktop | Upload the ZIP | Package follows Anthropic's documented layout; upload in the web interface has not been tested by the author yet |
 | Other Agent Skills tools | Copy the folder | Not tested |
 
