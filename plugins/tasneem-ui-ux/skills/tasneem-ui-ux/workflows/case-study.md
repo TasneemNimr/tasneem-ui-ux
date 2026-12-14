@@ -1,0 +1,2 @@
+# Case Study workflow
+Collect verified project context, role, constraints, process, design decisions, artifacts and outcome evidence. Build story from problem to solution with readable screenshots, real mockups and accessible typography. Never invent research, metrics, employer or contribution. Distinguish concept work from shipped product. Structure: context, challenge, flow, visual system, motion, outcome/next steps, credits.

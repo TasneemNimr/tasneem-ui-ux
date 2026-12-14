@@ -1,0 +1,2 @@
+# Tasneem UI UX
+A portable Agent Skill for personal UI/UX art direction, UX, systems, motion, Figma and implementation. Start with SKILL.md. See README-AR.md for installation and daily use. The human-facing title is Tasneem UI UX; the portable identifier is tasneem-ui-ux. No network, credentials or runtime packages are required for the core instructions or demo. Editing Figma or a codebase requires appropriate tools and permissions. Version 1.0.0 is an initial working hypothesis pending visual calibration and Claude-side activation testing.

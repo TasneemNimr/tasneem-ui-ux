@@ -1,0 +1,51 @@
+{
+  "positive": [
+    {
+      "prompt": "Design RTL education app splash, three onboarding screens and lesson progress; optionally English.",
+      "expectedMode": "CREATE",
+      "expectedIntensity": "Expressive"
+    },
+    {
+      "prompt": "Design patient appointment booking, confirmation and error/retry.",
+      "expectedMode": "CREATE",
+      "expectedIntensity": "Essential"
+    },
+    {
+      "prompt": "Design dense dashboard with filters, table and empty/loading/error states.",
+      "expectedMode": "CREATE",
+      "expectedIntensity": "Essential"
+    },
+    {
+      "prompt": "Design storefront product details and cart with clear price/availability.",
+      "expectedMode": "CREATE",
+      "expectedIntensity": "Expressive"
+    },
+    {
+      "prompt": "Design UI/UX, front-end and AI portfolio with case stories and realistic mockups.",
+      "expectedMode": "CREATE",
+      "expectedIntensity": "Immersive"
+    },
+    {
+      "prompt": "عدّل الموشن للأزرار فقط دون تغيير الألوان",
+      "expectedMode": "MOTION"
+    },
+    {
+      "prompt": "Audit my dashboard against my design DNA",
+      "expectedMode": "AUDIT"
+    },
+    {
+      "prompt": "Implement exact Figma page Mobile UI only",
+      "expectedMode": "FIGMA"
+    }
+  ],
+  "negative": [
+    {
+      "prompt": "What is 15 times 8?",
+      "expected": "Do not activate"
+    },
+    {
+      "prompt": "Summarize this history chapter",
+      "expected": "Do not activate"
+    }
+  ]
+}

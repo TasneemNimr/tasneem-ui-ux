@@ -1,0 +1,2 @@
+# Design philosophy
+Creativity + clarity + interaction + emotion + functionality + feasibility. Prioritize task success first, brand second, distinctive craft third, experimental flourish last. Design for first use and repeated use. Prefer one striking decision over ten trends. Match presentation to actual content and avoid adding a card when a heading or list is sufficient. A consistent designer's approach is not a consistent product palette. Document tradeoffs and choose the minimum complexity that achieves the intended feeling.

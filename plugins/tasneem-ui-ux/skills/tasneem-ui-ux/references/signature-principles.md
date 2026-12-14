@@ -1,0 +1,15 @@
+# Six signature principles — working V1
+Permanent = principles and behavior; adaptive = expressions; experimental = reversible creative accents. Never require all screens to display all six visibly.
+| Principle | Purpose and visual cue | Apply / avoid | Figma / implementation | Accessibility |
+|---|---|---|---|---|
+| Rhythmic Structure | Distinct intentional spacing; grouped content, asymmetric focal area within a grid | Use 4pt units, aligned edges, purposeful section rhythm; avoid arbitrary gaps or forcing a bento grid | Auto Layout gap/padding and grid; CSS logical spacing and grid | Reading and focus order follow tasks, no overlap on zoom |
+| Quiet Hierarchy | One clear focal element, contrasting supporting text with deliberate weight | Use size, weight and whitespace; avoid bold everywhere and giant headlines | Semantic text styles; real headings, clamp for display only | Contrast and text resizing, never color alone |
+| Soft Precision | Calibrated curves, understated depth, coherent saturation | Use related radii and light elevation; avoid every item as a pill, dark shadow, low-contrast labels | Radius/elevation variables; semantic CSS tokens | Borders or contrast identify inputs/focus even without shadows |
+| Tactile Pulse | Responsive soft compression, controlled recovery, state feedback | Use on deliberate actions; avoid bouncy forms, repeat animation or delayed navigation | Pressed variant and Smart Animate; CSS/Motion spring on visual inner layer | Keep hit target fixed, keyboard feedback and reduced motion |
+| Narrative Layers | A meaningful focal composition, layered imagery or progressive content | Use editorial/credit-like presentation or 3D mockup when useful; avoid unrelated blobs, fake charts, forced imagery | Grid, clipped images, editable frames; responsive media and transform layers | Logical DOM order, useful alt, decorative assets hidden |
+| Native Flow | Arabic/English feel equally natural, flows respect context | Use task-based direction and native writing; avoid blind mirroring or translated overflow | RTL variants and paired text styles; dir/lang, logical CSS, bdi | Keyboard order, labels and readable local numbers |
+
+## Three-layer model
+A: All six principles are durable defaults unless evidence or accessibility requires adaptation. B: adapt colors, typography, radius, density, card geometry, icons, illustrations and motion intensity to brand and tasks. C: test one or two novel ideas (spring, shared-element, organic cutout, editorial overlap, 3D) per major experience; remove when they obscure the task.
+## Correct vs incorrect
+Education: focused learning path and responsive CTA with calm secondary cards vs five animated cards competing for attention. Healthcare: prominent appointment action, plain status and measured transition vs playful parallax during booking. Dashboard: clear columns, consistent rows and small focus feedback vs identical decorative tiles. Portfolio: device-led story with controlled depth vs heavy particles and distorted mockups. A recognizability claim requires human testing with name/logo removed.

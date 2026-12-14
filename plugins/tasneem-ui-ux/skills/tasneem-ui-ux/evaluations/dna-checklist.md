@@ -1,0 +1,2 @@
+# Recognition check
+Strip names, logo, watermarks and client-specific palette from comparison where feasible (keep task content). Compare rhythm, hierarchy, material restraint, motion feedback, narrative and native flow. Use five different industries and at least two distinct brand palettes. Check that each design remains appropriate for its audience. If comparing with humans, randomize designs and collect blind judgments; report sample, method and limitations. Until then report only heuristic similarities, not recognition rates.

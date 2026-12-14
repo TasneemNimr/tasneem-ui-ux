@@ -1,0 +1,9 @@
+{
+  "unit": "px",
+  "small": 4,
+  "input": 8,
+  "card": 12,
+  "panel": 16,
+  "feature": 24,
+  "pill": 999
+}

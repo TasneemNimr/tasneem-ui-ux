@@ -1,0 +1,2 @@
+# Redesign workflow
+Capture baseline and exact protected scope. Identify top friction/generic patterns with evidence. Preserve logo, required colors/font and functional content. Choose changes by priority, create reversible version when possible. Polish spacing, hierarchy, component states and motion; compare before/after at matching viewport. Verify unchanged scope and interactions. Output changes, rationale and outstanding issues.

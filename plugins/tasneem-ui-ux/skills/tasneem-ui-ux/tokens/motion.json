@@ -1,0 +1,36 @@
+{
+  "durationMs": {
+    "press": 90,
+    "feedback": 150,
+    "state": 220,
+    "screen": 320,
+    "story": 480
+  },
+  "delayMs": {
+    "none": 0,
+    "stagger": 40,
+    "staggerCap": 250
+  },
+  "easing": {
+    "enter": "cubic-bezier(.2,.8,.2,1)",
+    "exit": "cubic-bezier(.4,0,1,1)"
+  },
+  "spring": {
+    "stiffness": 420,
+    "damping": 30,
+    "mass": 0.8
+  },
+  "distancePx": [
+    4,
+    8,
+    16,
+    24
+  ],
+  "scale": {
+    "press": 0.965,
+    "hover": 1.015
+  },
+  "rotationDeg": 5,
+  "overshootTargetMax": 0.02,
+  "reducedMotion": "no nonessential transforms; retain visible state feedback"
+}

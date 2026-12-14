@@ -1,0 +1,14 @@
+{
+  "name": "tasneem-skills",
+  "description": "Claude skills by Tasneem.",
+  "owner": { "name": "Tasneem", "url": "https://github.com/TasneemNimr" },
+  "plugins": [
+    {
+      "name": "tasneem-ui-ux",
+      "source": "./plugins/tasneem-ui-ux",
+      "description": "Tasneem UI UX design DNA: UI/UX art direction, redesign, audits, design systems, motion, Arabic/English RTL/LTR and front-end handoff.",
+      "category": "design",
+      "keywords": ["ui", "ux", "design-system", "motion", "rtl", "arabic"]
+    }
+  ]
+}

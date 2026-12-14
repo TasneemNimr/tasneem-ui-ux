@@ -1,0 +1,2 @@
+# Create workflow
+Read brief and UX/layout/industry references. Inventory content and states; draw task flow and choose responsive structure. Explore three directions for major projects and select one. Map tokens and components; design primary flow and alternate states. Apply language and motion. Build requested artifact, audit and deliver. For mobile include safe areas and touch; for web check reflow and navigation. Output: editable design/spec or working code, flow, states, rationale, validation.

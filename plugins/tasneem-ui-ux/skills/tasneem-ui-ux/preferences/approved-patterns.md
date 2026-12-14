@@ -1,0 +1,2 @@
+# Approved / explicitly stated preferences
+Confirmed from the provided brief: 4pt grid, subtle shadows, bold used selectively, responsive tactile button feedback, meaningful motion, natural RTL/LTR, respect brand. Rubik is a preferred Arabic starting point. Specific candidate button shapes, spring values and the six principle names are proposed, not approved visual patterns. Add a dated approval with scope and evidence after calibration.

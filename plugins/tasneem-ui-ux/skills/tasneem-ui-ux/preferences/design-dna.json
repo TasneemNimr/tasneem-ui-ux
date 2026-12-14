@@ -1,0 +1,47 @@
+{
+  "version": "1.0.0",
+  "status": "working-v1-pending-calibration",
+  "confirmedGlobal": [
+    "4-point spacing",
+    "subtle shadows",
+    "purposeful bold",
+    "purposeful rich motion",
+    "tactile press feedback",
+    "avoid generic AI design",
+    "bilingual quality"
+  ],
+  "preferredDefaults": {
+    "arabicTypeface": "Rubik unless brand specifies otherwise"
+  },
+  "inferredPermanent": [
+    "Rhythmic Structure",
+    "Quiet Hierarchy",
+    "Soft Precision",
+    "Tactile Pulse",
+    "Narrative Layers",
+    "Native Flow"
+  ],
+  "adaptive": [
+    "brand colors",
+    "typography",
+    "density",
+    "radius",
+    "illustration",
+    "motion intensity"
+  ],
+  "experimental": [
+    "Soft Capsule",
+    "Soft Block",
+    "Offset Layer",
+    "editorial overlap",
+    "subtle 3D"
+  ],
+  "projectSpecific": {},
+  "validationNeeded": [
+    "geometry",
+    "icon style",
+    "spring parameters",
+    "composition",
+    "visual recognition"
+  ]
+}

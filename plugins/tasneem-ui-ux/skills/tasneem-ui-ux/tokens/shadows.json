@@ -1,0 +1,6 @@
+{
+  "flat": "none",
+  "subtle": "0 2px 8px rgba(20,30,40,.06)",
+  "floating": "0 8px 24px rgba(20,30,40,.10)",
+  "overlay": "0 16px 48px rgba(20,30,40,.14)"
+}
