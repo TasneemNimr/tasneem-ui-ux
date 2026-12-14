@@ -2,6 +2,15 @@
 
 This project follows [Semantic Versioning](https://semver.org/).
 
+## [1.0.1]
+
+No changes to the skill's instructions or behavior.
+
+- First release built and published by the automated GitHub Actions pipeline.
+- Installers verified in CI on Windows, Linux and macOS.
+
+**Install:** download `tasneem-ui-ux-v1.0.1.zip` below and upload it to Claude, or follow the [README](https://github.com/TasneemNimr/tasneem-ui-ux#readme) / [العربية](https://github.com/TasneemNimr/tasneem-ui-ux/blob/main/README.ar.md).
+
 ## [1.0.0]
 
 First public release.

@@ -3,7 +3,7 @@ name: tasneem-ui-ux
 description: Apply Tasneem UI UX design DNA to web, mobile, Figma, UI redesign, UX audits, design systems, motion, bilingual RTL/LTR, prototypes and front-end handoff. Use for تصميم واجهات and تجربة المستخدم.
 metadata:
   author: Tasneem
-  version: "1.0.0"
+  version: "1.0.1"
   display-name: Tasneem UI UX
 ---
 # Tasneem UI UX — Personal Design DNA
